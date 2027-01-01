@@ -1,0 +1,11 @@
+{
+  "name": "shorepact-itch",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/session.test.mjs && node tests/build.test.mjs",
+    "build": "node tools/build.mjs",
+    "smoke": "node tests/smoke.mjs"
+  }
+}

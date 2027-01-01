@@ -1,0 +1,172 @@
+:root {
+  --red: #ff2d3f;
+  --red-deep: #b00d1c;
+  --bg-0: #0b0b10;
+  --bg-1: #15151f;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: #f4f4f8;
+  background:
+    radial-gradient(120% 90% at 50% 0%, var(--bg-1) 0%, var(--bg-0) 60%);
+  overflow: hidden;
+}
+
+/* Full-screen red flash while the horn is active */
+.flash {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(80% 80% at 50% 45%, rgba(255, 45, 63, 0.35), transparent 70%);
+  opacity: 0;
+  transition: opacity 90ms ease-out;
+  z-index: 0;
+}
+body.active .flash {
+  opacity: 1;
+}
+
+.stage {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 38px;
+  padding: 24px;
+}
+
+.title {
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: 10px;
+  text-indent: 10px;
+  color: #fff;
+  text-shadow: 0 0 22px rgba(255, 45, 63, 0.45);
+}
+
+/* The button */
+.horn {
+  position: relative;
+  width: 230px;
+  height: 230px;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  background:
+    radial-gradient(circle at 50% 32%, #ff6470 0%, var(--red) 42%, var(--red-deep) 100%);
+  box-shadow:
+    0 22px 40px rgba(0, 0, 0, 0.55),
+    inset 0 -10px 26px rgba(0, 0, 0, 0.4),
+    inset 0 8px 20px rgba(255, 255, 255, 0.28);
+  transition: transform 60ms ease, box-shadow 60ms ease;
+  outline: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.horn::after {
+  /* glossy highlight */
+  content: "";
+  position: absolute;
+  top: 16px;
+  left: 28px;
+  right: 28px;
+  height: 70px;
+  border-radius: 50%;
+  background: linear-gradient(rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0));
+  opacity: 0.7;
+  pointer-events: none;
+}
+
+.horn:focus-visible {
+  box-shadow:
+    0 22px 40px rgba(0, 0, 0, 0.55),
+    inset 0 -10px 26px rgba(0, 0, 0, 0.4),
+    inset 0 8px 20px rgba(255, 255, 255, 0.28),
+    0 0 0 4px rgba(255, 255, 255, 0.5);
+}
+
+body.active .horn {
+  transform: scale(0.94);
+  box-shadow:
+    0 8px 18px rgba(0, 0, 0, 0.5),
+    inset 0 -6px 18px rgba(0, 0, 0, 0.5),
+    inset 0 6px 16px rgba(255, 255, 255, 0.2);
+  animation: shake 90ms linear infinite;
+}
+
+.emoji {
+  position: relative;
+  z-index: 2;
+  font-size: 88px;
+  line-height: 1;
+  filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.4));
+  pointer-events: none;
+}
+
+/* Expanding rings while active */
+.rings,
+.rings span {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  pointer-events: none;
+}
+.rings span {
+  border: 3px solid rgba(255, 45, 63, 0.6);
+  opacity: 0;
+}
+body.active .rings span {
+  animation: ring 900ms ease-out infinite;
+}
+body.active .rings span:nth-child(2) {
+  animation-delay: 300ms;
+}
+body.active .rings span:nth-child(3) {
+  animation-delay: 600ms;
+}
+
+.hint {
+  font-size: 14px;
+  color: #9a9aa8;
+  letter-spacing: 0.3px;
+}
+
+kbd {
+  font-family: inherit;
+  font-size: 12px;
+  padding: 2px 7px;
+  border-radius: 6px;
+  background: #23232f;
+  border: 1px solid #34343f;
+  color: #e6e6ee;
+}
+
+@keyframes shake {
+  0% { transform: scale(0.94) translate(0, 0); }
+  25% { transform: scale(0.94) translate(-2px, 1px); }
+  50% { transform: scale(0.94) translate(2px, -1px); }
+  75% { transform: scale(0.94) translate(-1px, -2px); }
+  100% { transform: scale(0.94) translate(1px, 2px); }
+}
+
+@keyframes ring {
+  0% { transform: scale(1); opacity: 0.7; }
+  100% { transform: scale(1.7); opacity: 0; }
+}

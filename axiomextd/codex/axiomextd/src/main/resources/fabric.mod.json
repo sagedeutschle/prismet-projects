@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "axiomextd",
+  "version": "${version}",
+  "name": "Axiom Conquest Smoother",
+  "description": "Smart Paste tool for Axiom — substitutes Conquest Reforged directional blocks at paste edges for smooth transitions.",
+  "authors": ["gtrktscrb"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.gtrktscrb.axiomextd.AxiomExtdMod"]
+  },
+  "mixins": ["axiomextd.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.2",
+    "fabric-api": "*",
+    "minecraft": "~1.20.1"
+  }
+}

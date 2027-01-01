@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "com.gtrktscrb.axiomextd.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "ClipboardMixin",
+    "PlacementMixin",
+    "MagicSelectionTaskMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

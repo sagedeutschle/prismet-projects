@@ -1,0 +1,11 @@
+dialog.landing-lesson{width:min(95vw,740px);max-height:min(92vh,900px);overflow:auto}
+.landing-lesson>div{display:grid;gap:12px;padding:clamp(16px,4vw,30px)}
+.landing-lesson header,.landing-actions{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.landing-lesson header h2{margin:0;padding-inline:0}
+.landing-lesson h3,.landing-lesson p{margin:0}
+.landing-lesson h3:focus{outline:none}
+.landing-board{max-width:100%;min-width:0}
+.landing-board .st-map{display:block;width:100%;max-height:48vh;margin:auto}
+.landing-actions{justify-content:flex-start}
+.landing-lesson summary{cursor:pointer;padding-block:8px}
+.landing-lesson header button{margin-inline-start:auto}

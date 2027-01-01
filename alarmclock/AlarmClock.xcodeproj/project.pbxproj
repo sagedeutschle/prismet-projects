@@ -1,0 +1,356 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		37534D24D1168D79FD835F15 /* AccentColor.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5891B2EB74F9DCAD162E1C1 /* AccentColor.swift */; };
+		47DB8D18538F6E04AAA44AA3 /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA66842023AB91C4E715D0C4 /* NotificationManager.swift */; };
+		52DEA60BF4F5CE79F07A7DD2 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDD7057FA7AB101B67F53C67 /* ContentView.swift */; };
+		61E33264CCA78C1C1E455B90 /* AppearanceMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50ED0959A3D24C14FA586557 /* AppearanceMode.swift */; };
+		B5EC9BAA45F6AA8044496553 /* AlarmClockApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C499A045D1942FC62B725AD6 /* AlarmClockApp.swift */; };
+		D59A275163F2639D9ACD863F /* Alarm.swift in Sources */ = {isa = PBXBuildFile; fileRef = DCA413008C1525F1A3601F8D /* Alarm.swift */; };
+		ED0676E92D2ECBF7BCD84D4C /* AlarmEditView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95209B81E752E8CB901739A3 /* AlarmEditView.swift */; };
+		F6FB1F862B61FCCF63C5756F /* Weekday.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C9D1BFFE30BE73528098843 /* Weekday.swift */; };
+		FDDB4B928D10AACDB5C61C6D /* AlarmListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5CDC71CA19B868B3F4B6C732 /* AlarmListView.swift */; };
+		FEB283B09BBE98E21BE739D1 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 313EA493C22167C07C3A20D5 /* SettingsView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		2C9D1BFFE30BE73528098843 /* Weekday.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Weekday.swift; sourceTree = "<group>"; };
+		313EA493C22167C07C3A20D5 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		50ED0959A3D24C14FA586557 /* AppearanceMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppearanceMode.swift; sourceTree = "<group>"; };
+		5CDC71CA19B868B3F4B6C732 /* AlarmListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlarmListView.swift; sourceTree = "<group>"; };
+		95209B81E752E8CB901739A3 /* AlarmEditView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlarmEditView.swift; sourceTree = "<group>"; };
+		A5891B2EB74F9DCAD162E1C1 /* AccentColor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccentColor.swift; sourceTree = "<group>"; };
+		C182BBCCA8FE71626A8CD54D /* AlarmClock.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = AlarmClock.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C499A045D1942FC62B725AD6 /* AlarmClockApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlarmClockApp.swift; sourceTree = "<group>"; };
+		CA66842023AB91C4E715D0C4 /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationManager.swift; sourceTree = "<group>"; };
+		CDD7057FA7AB101B67F53C67 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		DCA413008C1525F1A3601F8D /* Alarm.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Alarm.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		00502E3F89857339C9C7971B /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				C499A045D1942FC62B725AD6 /* AlarmClockApp.swift */,
+				CDD7057FA7AB101B67F53C67 /* ContentView.swift */,
+				C3BDC0F6C323FA2F23FF1427 /* Models */,
+				CF7C578805B68BA65FAE41BF /* Services */,
+				879F227F9D1706E700D09DF6 /* Views */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		6D64E8A388AE5CA4D9FFF381 = {
+			isa = PBXGroup;
+			children = (
+				00502E3F89857339C9C7971B /* Sources */,
+				F15E2A36A55EFD991644E3AC /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		879F227F9D1706E700D09DF6 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				95209B81E752E8CB901739A3 /* AlarmEditView.swift */,
+				5CDC71CA19B868B3F4B6C732 /* AlarmListView.swift */,
+				313EA493C22167C07C3A20D5 /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		C3BDC0F6C323FA2F23FF1427 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A5891B2EB74F9DCAD162E1C1 /* AccentColor.swift */,
+				DCA413008C1525F1A3601F8D /* Alarm.swift */,
+				50ED0959A3D24C14FA586557 /* AppearanceMode.swift */,
+				2C9D1BFFE30BE73528098843 /* Weekday.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		CF7C578805B68BA65FAE41BF /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				CA66842023AB91C4E715D0C4 /* NotificationManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		F15E2A36A55EFD991644E3AC /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C182BBCCA8FE71626A8CD54D /* AlarmClock.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D76F099F2DD71529ADD3DA48 /* AlarmClock */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 686B26ED90284D287376163C /* Build configuration list for PBXNativeTarget "AlarmClock" */;
+			buildPhases = (
+				B4154C8F7A30E6C05D6C2EB9 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AlarmClock;
+			packageProductDependencies = (
+			);
+			productName = AlarmClock;
+			productReference = C182BBCCA8FE71626A8CD54D /* AlarmClock.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		58DED3ACD6530F01906B55DA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					D76F099F2DD71529ADD3DA48 = {
+					};
+				};
+			};
+			buildConfigurationList = B5413A5662259A84E34F6A53 /* Build configuration list for PBXProject "AlarmClock" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 6D64E8A388AE5CA4D9FFF381;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = F15E2A36A55EFD991644E3AC /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D76F099F2DD71529ADD3DA48 /* AlarmClock */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B4154C8F7A30E6C05D6C2EB9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				37534D24D1168D79FD835F15 /* AccentColor.swift in Sources */,
+				D59A275163F2639D9ACD863F /* Alarm.swift in Sources */,
+				B5EC9BAA45F6AA8044496553 /* AlarmClockApp.swift in Sources */,
+				ED0676E92D2ECBF7BCD84D4C /* AlarmEditView.swift in Sources */,
+				FDDB4B928D10AACDB5C61C6D /* AlarmListView.swift in Sources */,
+				61E33264CCA78C1C1E455B90 /* AppearanceMode.swift in Sources */,
+				52DEA60BF4F5CE79F07A7DD2 /* ContentView.swift in Sources */,
+				47DB8D18538F6E04AAA44AA3 /* NotificationManager.swift in Sources */,
+				FEB283B09BBE98E21BE739D1 /* SettingsView.swift in Sources */,
+				F6FB1F862B61FCCF63C5756F /* Weekday.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0F7D4288EA8D11E591C4E4D6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = AlarmClock;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.example.AlarmClock;
+				PRODUCT_NAME = AlarmClock;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		71CC947C3C2765B44962245B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		AC4893DB047872C29D525DAB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		B732176301E60C5EB16C9C1D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = AlarmClock;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.example.AlarmClock;
+				PRODUCT_NAME = AlarmClock;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		686B26ED90284D287376163C /* Build configuration list for PBXNativeTarget "AlarmClock" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B732176301E60C5EB16C9C1D /* Debug */,
+				0F7D4288EA8D11E591C4E4D6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B5413A5662259A84E34F6A53 /* Build configuration list for PBXProject "AlarmClock" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				71CC947C3C2765B44962245B /* Debug */,
+				AC4893DB047872C29D525DAB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 58DED3ACD6530F01906B55DA /* Project object */;
+}

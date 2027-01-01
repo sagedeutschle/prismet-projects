@@ -1,0 +1,384 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		09B8C33126A06F66144CD430 /* SteamRewindApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 842E9D0610F6A329DAA11A65 /* SteamRewindApp.swift */; };
+		1A772706690D1150FA4ACB97 /* SteamAPIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C2F32DC46191C305539C288 /* SteamAPIClient.swift */; };
+		278B6033CC53395CF841A190 /* SteamDataProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = C998144964578669585A12A6 /* SteamDataProvider.swift */; };
+		41ADA5FFBF63CB4963773BD4 /* SteamMetrics.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD708F7B096B64D35BDFDDA7 /* SteamMetrics.swift */; };
+		7B668E1C053CDBC40F974C53 /* Fixtures.swift in Sources */ = {isa = PBXBuildFile; fileRef = 981FA96BE734A23520A9C38A /* Fixtures.swift */; };
+		7EDA08FAD6CE10703187AB63 /* RewindDesign.swift in Sources */ = {isa = PBXBuildFile; fileRef = E78AD686A2FE8AE192A4AD86 /* RewindDesign.swift */; };
+		9EAF49E398BDFD42366C9272 /* ExplorerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E87F6F7FB5AFA1E14F6BD94 /* ExplorerView.swift */; };
+		A65CCC27B6564FEB8D6D5F59 /* SteamProfileSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7558FF6569A7437C3846BF26 /* SteamProfileSnapshot.swift */; };
+		A8392C7D7227019605643184 /* LensCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DFC1C96C2BA5F1DC280A157 /* LensCatalog.swift */; };
+		D9BA901EDDF742FF2BDB2248 /* LiveSteamDataProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC0CA139B103DDCEE679C7AD /* LiveSteamDataProvider.swift */; };
+		ECDAA88AB999782EA557814E /* ExplorerModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 093C6A3865E2624255DCCAAC /* ExplorerModel.swift */; };
+		ED241271FFFC553E9EA4A075 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E72A5D88F640236BF7D31FFD /* ContentView.swift */; };
+		FED647AB882D29CD2AEE01A3 /* Formatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FD8B90359A14FDF0069E768 /* Formatting.swift */; };
+		FF370A347D6DC3B8AEA21DB4 /* SteamCredentials.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC5649FAE9A5249983D88B1A /* SteamCredentials.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		093C6A3865E2624255DCCAAC /* ExplorerModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExplorerModel.swift; sourceTree = "<group>"; };
+		0DFC1C96C2BA5F1DC280A157 /* LensCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LensCatalog.swift; sourceTree = "<group>"; };
+		0E87F6F7FB5AFA1E14F6BD94 /* ExplorerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExplorerView.swift; sourceTree = "<group>"; };
+		2FD8B90359A14FDF0069E768 /* Formatting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Formatting.swift; sourceTree = "<group>"; };
+		4C2F32DC46191C305539C288 /* SteamAPIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SteamAPIClient.swift; sourceTree = "<group>"; };
+		7558FF6569A7437C3846BF26 /* SteamProfileSnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SteamProfileSnapshot.swift; sourceTree = "<group>"; };
+		842E9D0610F6A329DAA11A65 /* SteamRewindApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SteamRewindApp.swift; sourceTree = "<group>"; };
+		981FA96BE734A23520A9C38A /* Fixtures.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Fixtures.swift; sourceTree = "<group>"; };
+		98B7F32C47BFEA2869D88B6B /* SteamRewind.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SteamRewind.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BC5649FAE9A5249983D88B1A /* SteamCredentials.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SteamCredentials.swift; sourceTree = "<group>"; };
+		C998144964578669585A12A6 /* SteamDataProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SteamDataProvider.swift; sourceTree = "<group>"; };
+		E72A5D88F640236BF7D31FFD /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		E78AD686A2FE8AE192A4AD86 /* RewindDesign.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RewindDesign.swift; sourceTree = "<group>"; };
+		EC0CA139B103DDCEE679C7AD /* LiveSteamDataProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveSteamDataProvider.swift; sourceTree = "<group>"; };
+		FD708F7B096B64D35BDFDDA7 /* SteamMetrics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SteamMetrics.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		4AE3479379272F248D3E12C2 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				981FA96BE734A23520A9C38A /* Fixtures.swift */,
+				2FD8B90359A14FDF0069E768 /* Formatting.swift */,
+				EC0CA139B103DDCEE679C7AD /* LiveSteamDataProvider.swift */,
+				4C2F32DC46191C305539C288 /* SteamAPIClient.swift */,
+				BC5649FAE9A5249983D88B1A /* SteamCredentials.swift */,
+				C998144964578669585A12A6 /* SteamDataProvider.swift */,
+				FD708F7B096B64D35BDFDDA7 /* SteamMetrics.swift */,
+				7558FF6569A7437C3846BF26 /* SteamProfileSnapshot.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		52238AA17553103BFFC0E55B /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				D59AA305110F2C4E5A5973DC /* App */,
+				4AE3479379272F248D3E12C2 /* Core */,
+				EDB80EBF200E84CF867CE2E5 /* Features */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		6615F3C9293E18A33CA5337D /* Explorer */ = {
+			isa = PBXGroup;
+			children = (
+				093C6A3865E2624255DCCAAC /* ExplorerModel.swift */,
+				0E87F6F7FB5AFA1E14F6BD94 /* ExplorerView.swift */,
+				0DFC1C96C2BA5F1DC280A157 /* LensCatalog.swift */,
+			);
+			path = Explorer;
+			sourceTree = "<group>";
+		};
+		997E43BA29EBEB0481A0031D = {
+			isa = PBXGroup;
+			children = (
+				52238AA17553103BFFC0E55B /* Sources */,
+				C57B790586FB2C98B1D71B6A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		99DE104C033CF182CBF410B7 /* Design */ = {
+			isa = PBXGroup;
+			children = (
+				E78AD686A2FE8AE192A4AD86 /* RewindDesign.swift */,
+			);
+			path = Design;
+			sourceTree = "<group>";
+		};
+		C57B790586FB2C98B1D71B6A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				98B7F32C47BFEA2869D88B6B /* SteamRewind.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D59AA305110F2C4E5A5973DC /* App */ = {
+			isa = PBXGroup;
+			children = (
+				E72A5D88F640236BF7D31FFD /* ContentView.swift */,
+				842E9D0610F6A329DAA11A65 /* SteamRewindApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		EDB80EBF200E84CF867CE2E5 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				99DE104C033CF182CBF410B7 /* Design */,
+				6615F3C9293E18A33CA5337D /* Explorer */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		018CF1CC359F9536C2782771 /* SteamRewind */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9DE1EB4F43434EBAE612BD83 /* Build configuration list for PBXNativeTarget "SteamRewind" */;
+			buildPhases = (
+				613B77963127E8737B360B4E /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SteamRewind;
+			packageProductDependencies = (
+			);
+			productName = SteamRewind;
+			productReference = 98B7F32C47BFEA2869D88B6B /* SteamRewind.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0AD5F78704BF4879DC270275 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 9BB56C86932D2FDEF4B2B429 /* Build configuration list for PBXProject "SteamRewind" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 997E43BA29EBEB0481A0031D;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = C57B790586FB2C98B1D71B6A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				018CF1CC359F9536C2782771 /* SteamRewind */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		613B77963127E8737B360B4E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ED241271FFFC553E9EA4A075 /* ContentView.swift in Sources */,
+				ECDAA88AB999782EA557814E /* ExplorerModel.swift in Sources */,
+				9EAF49E398BDFD42366C9272 /* ExplorerView.swift in Sources */,
+				7B668E1C053CDBC40F974C53 /* Fixtures.swift in Sources */,
+				FED647AB882D29CD2AEE01A3 /* Formatting.swift in Sources */,
+				A8392C7D7227019605643184 /* LensCatalog.swift in Sources */,
+				D9BA901EDDF742FF2BDB2248 /* LiveSteamDataProvider.swift in Sources */,
+				7EDA08FAD6CE10703187AB63 /* RewindDesign.swift in Sources */,
+				1A772706690D1150FA4ACB97 /* SteamAPIClient.swift in Sources */,
+				FF370A347D6DC3B8AEA21DB4 /* SteamCredentials.swift in Sources */,
+				278B6033CC53395CF841A190 /* SteamDataProvider.swift in Sources */,
+				41ADA5FFBF63CB4963773BD4 /* SteamMetrics.swift in Sources */,
+				A65CCC27B6564FEB8D6D5F59 /* SteamProfileSnapshot.swift in Sources */,
+				09B8C33126A06F66144CD430 /* SteamRewindApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		36FF6697186FC8F77AD31052 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.1;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		4B75E205420C6F646B962881 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.gtrktscrb.steamrewind;
+				PRODUCT_NAME = SteamRewind;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		4E3B455C8EEBC7CBADB24914 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.gtrktscrb.steamrewind;
+				PRODUCT_NAME = SteamRewind;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		DBBBE5F1BA0F1D8F63670E77 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.1;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		9BB56C86932D2FDEF4B2B429 /* Build configuration list for PBXProject "SteamRewind" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				36FF6697186FC8F77AD31052 /* Debug */,
+				DBBBE5F1BA0F1D8F63670E77 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9DE1EB4F43434EBAE612BD83 /* Build configuration list for PBXNativeTarget "SteamRewind" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4E3B455C8EEBC7CBADB24914 /* Debug */,
+				4B75E205420C6F646B962881 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 0AD5F78704BF4879DC270275 /* Project object */;
+}

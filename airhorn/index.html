@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self'; media-src 'self'"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Airhorn</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="flash" id="flash"></div>
+
+    <main class="stage">
+      <h1 class="title">AIRHORN</h1>
+
+      <button class="horn" id="horn" aria-label="Sound the airhorn">
+        <span class="rings" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </span>
+        <span class="emoji" aria-hidden="true">📢</span>
+      </button>
+
+      <p class="hint">Click the button — or press <kbd>Space</kbd> — to blast</p>
+    </main>
+
+    <script src="renderer.js"></script>
+  </body>
+</html>

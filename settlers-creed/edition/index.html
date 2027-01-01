@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Settlers Creed</title>
+<link rel="icon" type="image/png" sizes="32x32" href="./icons/settlers-creed-32.png">
+<link rel="icon" type="image/png" sizes="64x64" href="./icons/settlers-creed-64.png">
+<link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png">
+<link rel="stylesheet" href="./theme/themes.css">
+<link rel="stylesheet" href="./game/table.css">
+<link rel="stylesheet" href="./edition.css">
+</head>
+<body>
+<div class="ed" id="app" data-stage="title">
+
+<header class="ed-bar">
+  <button class="ed-mark ed-play-only" id="mark" type="button" aria-label="Settlers Creed title screen">
+    <img src="./icons/settlers-creed-64.png" width="32" height="32" alt="">
+    <span>Settlers Creed</span>
+  </button>
+  <div class="ed-bar-actions">
+    <button type="button" class="ed-quiet ed-play-only" id="open-menu" aria-keyshortcuts="Escape">Menu</button>
+  </div>
+</header>
+
+<main id="title" class="ed-title">
+  <section class="ed-lid" aria-labelledby="game-title">
+    <div class="ed-lid-art" id="lid-art"></div>
+    <div class="ed-lid-copy">
+      <h1 id="game-title">Settlers Creed</h1>
+      <p>Roll for resources, trade, and build on a small island. First to 10 points wins.</p>
+    </div>
+    
+  </section>
+
+  <nav class="ed-desk ed-home" aria-label="Main menu">
+    <button type="button" data-page="setup">Play</button>
+    <button type="button" data-page="saves">Saved Games</button>
+    <button type="button" data-page="rules">How to Play</button>
+    <button type="button" data-page="records">Records</button>
+    <button type="button" data-page="settings">Settings</button>
+    <p class="ed-meta" id="engine-state" role="status" aria-live="polite"></p>
+  </nav>
+</main>
+
+<main id="play" class="ed-play" hidden>
+  <h2 class="ed-sr" id="play-heading" tabindex="-1">Table</h2>
+  <div id="table"></div>
+</main>
+
+<p class="ed-status" id="status" role="status" aria-live="polite"></p>
+
+<dialog id="setup" class="ed-dialog" aria-labelledby="new-heading">    <form class="ed-new" id="new-game">
+      <h2 id="new-heading">Play</h2>
+      <fieldset class="ed-seats">
+        <legend>Players</legend>
+        <div class="ed-seat-options">
+          <label><input type="radio" name="seats" value="2" checked><span>2</span></label>
+          <label><input type="radio" name="seats" value="3"><span>3</span></label>
+          <label><input type="radio" name="seats" value="4"><span>4</span></label>
+        </div>
+        <ol class="ed-chairs" id="chairs" aria-label="Seats at this table"></ol>
+      </fieldset>
+      <button type="submit" class="ed-primary" id="start">Start game</button>
+      <button type="button" data-close>Back</button>
+    </form></dialog>
+<dialog id="saves" class="ed-dialog" aria-labelledby="saves-title"><form method="dialog"><h2 id="saves-title">Saved Games</h2>    <div class="ed-continue" id="continue-block" hidden>
+      <button type="button" class="ed-primary" id="continue">Continue game</button>
+      <p class="ed-meta" id="continue-meta"></p>
+    </div>
+
+<p id="no-saves">No saved game on this browser.</p><div class="ed-row"><button value="close">Back</button></div></form></dialog>
+<dialog id="records" class="ed-dialog" aria-labelledby="records-title"><form method="dialog"><h2 id="records-title">Records</h2><p id="record-summary"></p><div class="ed-row"><button value="close">Back</button></div></form></dialog>
+<dialog id="settings" class="ed-dialog" aria-labelledby="settings-title">
+  <form method="dialog">
+    <h2 id="settings-title">Settings</h2>
+    <div class="ed-stack">
+      <button type="button" data-page="audio">Audio</button>
+      <button type="button" data-page="board">Board &amp; solo pace</button>
+      <button type="button" data-page="preferences">Player preferences</button>
+      <button type="button" data-page="themes">Theme <span class="ed-setting-value" id="selected-theme"></span></button>
+      <button type="button" data-page="help">Help &amp; support</button>
+    </div>
+    <div class="ed-row"><button value="back">Back</button></div>
+  </form>
+</dialog>
+<dialog id="audio" class="ed-dialog" aria-labelledby="audio-title">
+  <form method="dialog">
+    <h2 id="audio-title">Audio</h2>
+    <label class="ed-setting-switch"><input type="checkbox" id="master-audio">Enable audio</label>
+    <div class="ed-stack">
+      <label for="music-volume">Music <output id="music-level" for="music-volume"></output></label>
+      <input id="music-volume" type="range" min="0" max="100">
+      <label for="effects-volume">Sound effects <output id="effects-level" for="effects-volume"></output></label>
+      <input id="effects-volume" type="range" min="0" max="100">
+      <button type="button" id="preview-effect">Preview sound effect</button>
+      <button type="button" id="resume-audio" hidden>Resume audio</button>
+    </div>
+    <div class="ed-row"><button value="back">Back</button></div>
+  </form>
+</dialog>
+<dialog id="board" class="ed-dialog" aria-labelledby="board-title">
+  <form method="dialog">
+    <h2 id="board-title">Board &amp; solo pace</h2>
+    <fieldset class="ed-options"><legend>Board view</legend>
+      <label><input type="radio" name="board-style" value="flat">Flat</label>
+      <label><input type="radio" name="board-style" value="popup3D">Pop-up</label>
+    </fieldset>
+    <label class="ed-setting-switch"><input type="checkbox" id="idle-animations">Idle animations</label>
+    <fieldset class="ed-options"><legend>Solo game pace</legend>
+      <label><input type="radio" name="pace" value="relaxed">Relaxed</label>
+      <label><input type="radio" name="pace" value="tabletop">Tabletop</label>
+      <label><input type="radio" name="pace" value="quick">Quick</label>
+    </fieldset>
+    <div class="ed-row"><button value="back">Back</button></div>
+  </form>
+</dialog>
+<dialog id="preferences" class="ed-dialog" aria-labelledby="preferences-title">
+  <form method="dialog" id="player-preferences">
+    <h2 id="preferences-title">Player preferences</h2>
+    <div class="ed-stack">
+      <label for="profile-name">Profile name</label>
+      <input type="text" id="profile-name" required maxlength="32" autocomplete="off">
+    </div>
+    <label class="ed-setting-switch"><input type="checkbox" id="reduce-motion">Reduce motion</label>
+    <label class="ed-setting-switch" id="haptics-setting" hidden><input type="checkbox" id="haptics">Haptics</label>
+    <div class="ed-row"><button type="button" data-close>Back</button><button value="save" class="ed-primary">Save preferences</button></div>
+  </form>
+</dialog>
+<dialog id="help" class="ed-dialog" aria-labelledby="help-title">
+  <form method="dialog">
+    <h2 id="help-title">Help &amp; support</h2>
+    <div class="ed-stack">
+      <button type="button" data-tutorial>Start tutorial</button>
+      <button type="button" data-page="rules">How to Play</button>
+      <a href="https://prismet.xyz/shorepact/support" target="_blank" rel="noopener noreferrer">Support</a>
+      <a href="https://prismet.xyz/shorepact/privacy" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
+    </div>
+    <div class="ed-row"><button value="back">Back</button></div>
+  </form>
+</dialog>
+<dialog id="menu" class="ed-dialog" aria-labelledby="menu-title">
+  <form method="dialog">
+    <h2 id="menu-title">Menu</h2>
+    <div class="ed-stack">
+      <button value="resume" class="ed-primary" autofocus>Return to the table</button>
+      <button type="button" data-page="rules">How to Play</button>
+      <button type="button" data-page="settings">Settings</button>
+      <button value="new" type="submit">New game</button>
+      <button value="title" type="submit">Title screen</button>
+    </div>
+    <p class="ed-meta" id="save-note"></p>
+  </form>
+</dialog>
+
+<dialog id="confirm-new" class="ed-dialog" aria-labelledby="confirm-title">
+  <form method="dialog">
+    <h2 id="confirm-title">Start a new game?</h2>
+    <p>The game in progress will end.</p>
+    <div class="ed-row">
+      <button value="keep">Keep playing</button>
+      <button value="new" class="ed-primary">New game</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="rules" class="ed-dialog ed-wide" aria-labelledby="rules-title">
+  <form method="dialog">
+    <h2 id="rules-title">How to Play</h2>
+    <button type="button" data-tutorial>Start tutorial</button>
+    <ol class="ed-steps">
+      <li><strong>Found the coast.</strong> Everyone places two settlements, each with a road. Your second settlement pays you one of each neighboring resource.</li>
+      <li><strong>Roll the dice.</strong> Every tile showing the rolled number pays the settlements and cities touching it.</li>
+      <li><strong>Trade.</strong> Offer a trade to a bot, or trade with the bank at 4 to 1. Harbors marked 3:1 or 2:1 improve the rate.</li>
+      <li><strong>Build.</strong> Roads connect new sites. A settlement is worth 1 point and a city 2. Development cards give a one-time action or a hidden point.</li>
+      <li><strong>Watch for a 7.</strong> Anyone holding more than 7 cards discards half. The roller then moves the raider, which stops that tile paying, and takes a card from a player beside it.</li>
+    </ol>
+    <p>The first player to reach 10 points wins. Bots take their turns automatically.</p>
+    <table class="ed-costs">
+      <caption>Building costs</caption>
+      <tbody>
+        <tr><th scope="row">Road</th><td>Brick, Lumber</td></tr>
+        <tr><th scope="row">Settlement</th><td>Brick, Lumber, Wool, Grain</td></tr>
+        <tr><th scope="row">City</th><td>2 Grain, 3 Ore</td></tr>
+        <tr><th scope="row">Development card</th><td>Wool, Grain, Ore</td></tr>
+      </tbody>
+    </table>
+    <div class="ed-row"><button value="close" class="ed-primary">Close</button></div>
+  </form>
+</dialog>
+
+<dialog id="themes" class="ed-dialog ed-wide" aria-labelledby="themes-title">
+  <form method="dialog">
+    <h2 id="themes-title">Theme</h2>
+    <p>Changes the board, pieces and soundtrack.</p>
+    <div class="ed-theme-grid" id="theme-grid"></div>
+    <div class="ed-row"><button value="close" class="ed-primary">Done</button></div>
+  </form>
+</dialog>
+
+<dialog id="result" class="ed-dialog" aria-labelledby="result-title">
+  <form method="dialog">
+    <h2 id="result-title"></h2>
+    <ol class="ed-standings" id="standings"></ol>
+    <p class="ed-meta" id="result-meta"></p>
+    <div class="ed-row">
+      <button value="board">View board</button>
+      <button value="title">Title screen</button>
+      <button value="again" class="ed-primary" autofocus>Play again</button>
+    </div>
+  </form>
+</dialog>
+
+</div>
+<script type="module" src="./edition.js"></script>
+</body>
+</html>
